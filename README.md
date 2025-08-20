@@ -4,7 +4,7 @@ Left pan content (either a number = mass in kg, or another scale name )
 right pan content ( mass or another scale name )
 output = for each scale - ScaleName, ExtraMassOnLeft, ExtraMassOnRight
  
- output = alphabetical (same as input order in the problem).
+ 
  
  assumptions
  1) each pan has eithet scale or mass 
